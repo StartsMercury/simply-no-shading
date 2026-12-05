@@ -1,13 +1,13 @@
 [versions]
 bedrockify = "1.11.8+mc26.2"
-fabric-api = "0.160.4+26.3"
-fabric-loader = "0.19.5"
-fabric-minecraft = "26.3-rc.2"
-iris = "1.11.2+26.2-fabric"
+fabric-api = "0.169.0+26.3"
+fabric-loader = "0.20.1"
+fabric-minecraft = "26.3"
+iris = "1.11.7+26.3-fabric"
 java = "25"
-minecraft = "26.3-rc-2"
-modmenu = "21.0.0-beta.1"
-sodium = "0.9.2-beta.1+mc26.2"
+minecraft = "26.3"
+modmenu = "21.0.2"
+sodium = "0.9.4-beta.2+mc26.3"
 
 [libraries]
 bedrockify = { module = "maven.modrinth:bedrockify", version.ref = "bedrockify" }
@@ -20,4 +20,4 @@ sodium-api = { module = "net.caffeinemc:sodium-fabric-api", version.ref = "sodiu
 sodium-fabric = { module = "net.caffeinemc:sodium-fabric", version.ref = "sodium" }
 
 [plugins]
-fabric-loom = "net.fabricmc.fabric-loom:1.17.20"
+fabric-loom = "net.fabricmc.fabric-loom:1.17.21"

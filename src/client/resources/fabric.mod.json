@@ -54,7 +54,7 @@
         "simply-no-shading.mixins.json"
     ],
     "depends": {
-        "fabricloader": ">=0.18",
+        "fabricloader": ">=0.19.0",
         "java": ">=${javaVersion}",
         "minecraft": "*"
     },
