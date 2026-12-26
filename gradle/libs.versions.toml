@@ -7,7 +7,7 @@ iris = "1.11.2+26.2-fabric"
 java = "25"
 minecraft = "26.3-rc-2"
 modmenu = "21.0.3"
-sodium = "0.9.2-beta.1+mc26.2"
+sodium = "0.9.4+mc26.3"
 
 [libraries]
 bedrockify = { module = "maven.modrinth:bedrockify", version.ref = "bedrockify" }
