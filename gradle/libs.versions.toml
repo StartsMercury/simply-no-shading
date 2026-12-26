@@ -20,4 +20,4 @@ sodium-api = { module = "net.caffeinemc:sodium-fabric-api", version.ref = "sodiu
 sodium-fabric = { module = "net.caffeinemc:sodium-fabric", version.ref = "sodium" }
 
 [plugins]
-fabric-loom = "net.fabricmc.fabric-loom:1.17.20"
+fabric-loom = "net.fabricmc.fabric-loom:1.20.2"
