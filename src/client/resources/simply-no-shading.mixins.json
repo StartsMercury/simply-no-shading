@@ -1,8 +1,9 @@
 {
     "required": true,
     "minVersion": "0.8",
-    "package": "io.github.startsmercury.simply_no_shading.mixin.client",
     "compatibilityLevel": "JAVA_25",
+    "package": "io.github.startsmercury.simply_no_shading.mixin.client",
+    "plugin": "io.github.startsmercury.simply_no_shading.mixin.client.SimplyNoShadingMixinPlugin",
     "client": [
         "bedrockify.BedrockBlockShadingMixin",
         "iris.IrisConfigMixin",
