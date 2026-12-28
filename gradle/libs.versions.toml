@@ -5,7 +5,7 @@ fabric-loader = "0.20.1"
 fabric-minecraft = "26.3"
 iris = "1.12.3+26.3-fabric"
 java = "25"
-minecraft = "26.3-rc-2"
+minecraft = "26.3"
 modmenu = "21.0.3"
 sodium = "0.9.4+mc26.3"
 
